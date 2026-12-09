@@ -20,6 +20,7 @@ export const personalInfo = {
 
 export const growthFilm = {
   title: "Tianya Weizhi (天涯未至)",
+  period: "2005.7 ~ 2027.7",
   url: "https://media.tianyasky.top/Tianya-Weizhi-Film-1080p.mp4",
   poster: "/tianya-weizhi-poster.webp"
 };

@@ -29,7 +29,8 @@ export default function Home() {
             <Contact />
             <hr />
             <section id="my-growth" className="section-content" aria-labelledby="my-growth-title">
-              <h1 id="my-growth-title">My Growth</h1>
+              <h1 id="my-growth-title"><span aria-hidden="true">🌱</span> My Growth</h1>
+              <p>{growthFilm.period}</p>
               <p><a id="growth-film-title" href={growthFilm.url}>{growthFilm.title}</a></p>
               <video
                 className="project-demo-video"

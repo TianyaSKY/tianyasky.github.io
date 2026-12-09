@@ -164,7 +164,8 @@ function homeShell() {
 <p>${esc(interestTags.join(' · '))}</p>
 <h2>Contact</h2>
 <p><a href="mailto:${esc(personalInfo.email)}">${esc(personalInfo.email)}</a></p>
-<h2 id="my-growth">My Growth</h2>
+<h2 id="my-growth"><span aria-hidden="true">🌱</span> My Growth</h2>
+<p>${esc(growthFilm.period)}</p>
 <p><a href="${esc(growthFilm.url)}">${esc(growthFilm.title)}</a></p>
 </div>`;
 }
