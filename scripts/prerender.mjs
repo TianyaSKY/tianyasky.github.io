@@ -17,7 +17,7 @@ const load = (relative) => import(pathToFileURL(path.join(root, relative)).href)
 
 const { projectCatalog } = await load('src/data/projectCatalog.js');
 const { buildRoutes, SITE_ORIGIN: SITE, clipText: clip } = await load('src/utils/routeMeta.js');
-const { personalInfo, stats, newsList, interestTags, educationInfo, awardsList } = await load('src/data/personalData.js');
+const { personalInfo, stats, newsList, interestTags, educationInfo, awardsList, growthFilm } = await load('src/data/personalData.js');
 const detailModules = {
   'vision-positioning': (await load('src/data/projects/visionPositioning.js')).default,
   'crowd-sigmod': (await load('src/data/projects/crowdSigmod.js')).default,
@@ -164,6 +164,8 @@ function homeShell() {
 <p>${esc(interestTags.join(' · '))}</p>
 <h2>Contact</h2>
 <p><a href="mailto:${esc(personalInfo.email)}">${esc(personalInfo.email)}</a></p>
+<h2 id="my-growth">My Growth</h2>
+<p><a href="${esc(growthFilm.url)}">${esc(growthFilm.title)}</a></p>
 </div>`;
 }
 

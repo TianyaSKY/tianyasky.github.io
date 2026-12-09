@@ -18,6 +18,12 @@ export const personalInfo = {
   ]
 };
 
+export const growthFilm = {
+  title: "Tianya Weizhi (天涯未至)",
+  url: "https://media.tianyasky.top/Tianya-Weizhi-Film-1080p.mp4",
+  poster: "/tianya-weizhi-poster.webp"
+};
+
 export const stats = [
   { id: "rank", label: "Class Rank", value: "7", sub: "/117", icon: "Trophy", color: "#2563eb" },
   { id: "gpa", label: "GPA", value: "3.72", sub: "/4.0", icon: "GraduationCap", color: "#0284c7" },

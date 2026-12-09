@@ -6,6 +6,7 @@ import ProjectsSection from '../components/ProjectsSection';
 import Education from '../components/Education';
 import Skills from '../components/Skills';
 import Contact from '../components/Contact';
+import { growthFilm } from '../data/personalData';
 
 export default function Home() {
   return (
@@ -26,6 +27,20 @@ export default function Home() {
             <Skills />
             <hr />
             <Contact />
+            <hr />
+            <section id="my-growth" className="section-content" aria-labelledby="my-growth-title">
+              <h1 id="my-growth-title">My Growth</h1>
+              <p><a id="growth-film-title" href={growthFilm.url}>{growthFilm.title}</a></p>
+              <video
+                className="project-demo-video"
+                src={growthFilm.url}
+                poster={growthFilm.poster}
+                aria-labelledby="growth-film-title"
+                controls
+                playsInline
+                preload="none"
+              />
+            </section>
           </section>
         </div>
       </article>
